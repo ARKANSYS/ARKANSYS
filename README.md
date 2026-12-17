@@ -7,7 +7,7 @@
 #### Sovereign Platforms & Storefronts
 - **[ARK-CERT (`cert.arkansys.dev`)](https://cert.arkansys.dev)** — Zero-Disclosure Offline Code Audit, 3x Ramped Benchmark & IP Valuation Capsule + 100%-Verified Extended Software Catalog
 - **[ARK Media Forge (`forge.arkansys.dev`)](https://forge.arkansys.dev)** — Air-Gapped Deterministic Media Synthesis & Studio Rendering Pipeline
-- **[ARKANSYS Official Store (`https://myshopify.com`)](https://https://myshopify.com)** — Direct Commercial Licensing, Enterprise Kernels & Technical Appraisal Suites
+- **[ARKANSYS Official Store (`https://myshopify.com`)](https://myshopify.com)** — Direct Commercial Licensing, Enterprise Kernels & Technical Appraisal Suites
 
 #### Recent Upstream Open-Source Contributions
 - `MelbourneSpaceProgram/msp_flight_software_public` (**PR #2**) — UART header bounds safety & `uint16_t` shift hardening
